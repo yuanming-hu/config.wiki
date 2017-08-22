@@ -1,0 +1,1 @@
+sudo apt-get install git htop tmux tree gitk meld
