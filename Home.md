@@ -2,4 +2,5 @@ sudo apt-get install git htop tmux tree gitk meld cmake build-essential g++ gcc 
 
 
 sudo pip install numpy future futures watchdog Pillow scipy pybind11 matplotlib opencv-python
+
 sudo pip3 install scipy opencv-python PyQt5 matplotlib pybind11 python3-tk
