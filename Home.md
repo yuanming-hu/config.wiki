@@ -7,6 +7,9 @@ cd ~/repos
 git clone https://github.com/yuanming-hu/config
 cp config/.* ~/
 
+echo "alias p=python3" | tee ~/.bashrc
+source ~/.bashrc
+
 sudo pip install numpy future futures watchdog Pillow scipy pybind11 matplotlib opencv-python scikit-image
 
 sudo pip3 install scipy opencv-python PyQt5 matplotlib pybind11 python3-tk
