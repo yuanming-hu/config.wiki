@@ -2,6 +2,10 @@
 ```
 sudo apt-get install git htop tmux tree gitk meld cmake build-essential g++ gcc alien dpkg-dev debhelper freeglut3-dev linux-headers-generic vim openssh* autossh ffmpeg vlc browser-plugin-vlc python3-tk trash-cli python3-pip libopenmpi-dev nfs-common
 
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-6 g++-6
+
 mkdir ~/repos
 cd ~/repos
 git clone https://github.com/yuanming-hu/config
