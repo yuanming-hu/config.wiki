@@ -1,3 +1,6 @@
+# Mac OS X
+brew install cmake git python3 
+
 # Ubuntu
 ```
 sudo apt-get install git htop tmux tree gitk meld cmake build-essential g++ gcc alien dpkg-dev debhelper freeglut3-dev linux-headers-generic vim openssh* autossh ffmpeg vlc browser-plugin-vlc python3-tk trash-cli python3-pip libopenmpi-dev nfs-common
