@@ -26,3 +26,22 @@ sudo pip3 install scipy opencv-python PyQt5 matplotlib pybind11 python3-tk
 ```
 sudo pacman -S make cmake htop tmux tree gitk meld intel-tbb embree openssh g++ gcc ffmpeg trash-cli mlocate tk
 ```
+
+# Clang-format with CLion
+You can use External Tools in CLion.
+
+Go to File->Settings->Tools->External Tools and click on the plus sign.
+
+A window should pop up. Use a name of your choice.
+
+For the Tool settings tab I'm using this configuration:
+
+Program: clang-format-3.7 (you should use the name of your executable here)
+
+Parameters: -i $FileName$
+
+Working directory: $FileDir$
+
+Now, with your file open, you can go to Tools->External tools and run the config above. It basically calls clang-format and does inplace formatting.
+
+You can also set a custom keymap to it, just search the name of your external tool in the Settings menu.
